@@ -1,22 +1,21 @@
+
 import java.util.Scanner;
 
 public class Main {
 
     public static void main(String[] args) {
         //programas não são alterados, são refatorados
-        //beecrownd 1004
 
         Scanner sc = new Scanner(System.in);
 
-        int  A, B, PROD;
+        int  A, B, SOMA;
         
         A = Integer.parseInt(sc.nextLine());
         B = Integer.parseInt(sc.nextLine());
 
-        PROD = A * B;
+        SOMA = A + B;
 
-        System.out.println("PROD = " + PROD);
+        System.out.printf("SOMA = " + SOMA);
         
-        //selecionar arquivo - refatorar nome do arquivo.java para Main - move-lo para fora Source Packages - abrir propriedades do projeto - Run - selecionar Main
     }
 }
